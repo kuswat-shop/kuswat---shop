@@ -6,8 +6,8 @@ backend:
 media_folder: "images/uploads"
 public_folder: "/images/uploads"
 
-site_url: https://YOUR-SITE-NAME.netlify.app
-display_url: https://YOUR-SITE-NAME.netlify.app
+site_url: https://kuswat.netlify.app
+display_url: https://kuswat.netlify.app
 
 locale: "en"
 
