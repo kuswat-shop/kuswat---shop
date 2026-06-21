@@ -1,0 +1,7 @@
+{
+  "categories": [
+    { "name": "Necklace", "slug": "necklace" },
+    { "name": "Hair Clip", "slug": "hair-clip" },
+    { "name": "Earrings", "slug": "earrings" }
+  ]
+}

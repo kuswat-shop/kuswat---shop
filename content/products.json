@@ -1,0 +1,85 @@
+{
+  "products": [
+    {
+      "id": "p001",
+      "name": "Lira Chain Necklace",
+      "price": 320,
+      "category": "necklace",
+      "image": "https://placehold.co/600x750/F2EAE0/2B2420?text=Lira+Necklace&font=raleway",
+      "badge": "New",
+      "description": "A fine layered chain with a single brushed pendant. Adjustable length, tarnish-resistant finish."
+    },
+    {
+      "id": "p002",
+      "name": "Orin Pearl Drop Necklace",
+      "price": 380,
+      "category": "necklace",
+      "image": "https://placehold.co/600x750/F2EAE0/2B2420?text=Orin+Necklace&font=raleway",
+      "badge": "",
+      "description": "Freshwater pearl pendant on a delicate gold-tone chain. Pairs well with everyday layering."
+    },
+    {
+      "id": "p003",
+      "name": "Veyl Coin Necklace",
+      "price": 350,
+      "category": "necklace",
+      "image": "https://placehold.co/600x750/F2EAE0/2B2420?text=Veyl+Necklace&font=raleway",
+      "badge": "Sale",
+      "description": "Minimal coin pendant with a hammered texture, on a thin snake chain."
+    },
+    {
+      "id": "p004",
+      "name": "Soft Hold Hair Clip",
+      "price": 220,
+      "category": "hair-clip",
+      "image": "https://placehold.co/600x750/EFE3D6/2B2420?text=Hair+Clip&font=raleway",
+      "badge": "New",
+      "description": "Matte gold-tone claw clip, strong grip, gentle on hair. One size fits most."
+    },
+    {
+      "id": "p005",
+      "name": "Pearl Edge Hair Clip",
+      "price": 250,
+      "category": "hair-clip",
+      "image": "https://placehold.co/600x750/EFE3D6/2B2420?text=Pearl+Clip&font=raleway",
+      "badge": "",
+      "description": "Classic clip finished with a row of small pearls along the edge."
+    },
+    {
+      "id": "p006",
+      "name": "Arc Twist Hair Clip",
+      "price": 200,
+      "category": "hair-clip",
+      "image": "https://placehold.co/600x750/EFE3D6/2B2420?text=Arc+Clip&font=raleway",
+      "badge": "",
+      "description": "Sculptural curved clip with a brushed matte finish for a relaxed updo."
+    },
+    {
+      "id": "p007",
+      "name": "Thread Hoop Earrings",
+      "price": 260,
+      "category": "earrings",
+      "image": "https://placehold.co/600x750/E7DCCB/2B2420?text=Hoop+Earrings&font=raleway",
+      "badge": "New",
+      "description": "Slim huggie hoops, lightweight enough for everyday wear."
+    },
+    {
+      "id": "p008",
+      "name": "Petal Stud Earrings",
+      "price": 240,
+      "category": "earrings",
+      "image": "https://placehold.co/600x750/E7DCCB/2B2420?text=Stud+Earrings&font=raleway",
+      "badge": "",
+      "description": "Small sculpted petal studs with a soft brushed texture."
+    },
+    {
+      "id": "p009",
+      "name": "Drip Drop Earrings",
+      "price": 300,
+      "category": "earrings",
+      "image": "https://placehold.co/600x750/E7DCCB/2B2420?text=Drop+Earrings&font=raleway",
+      "badge": "Sale",
+      "description": "Elongated drop earrings with a gentle taper, finished with a polished edge."
+    }
+  ]
+}
